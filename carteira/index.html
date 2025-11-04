@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Carteira GO card</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="card-header">
+                <h1>Cadastro</h1>
+                <p>Preencha seus dados para continuar</p>
+            </div>
+            <div class="card-content">
+                <form id="registrationForm" class="form">
+                    <!-- Foto -->
+                    <div class="form-group">
+                        <label for="foto">Foto</label>
+                        <div class="foto-section">
+                            <div id="fotoPreview" class="foto-preview"></div>
+                            <label for="foto-input" class="upload-label">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="17 8 12 3 7 8"></polyline>
+                                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                                </svg>
+                                Escolher Foto
+                            </label>
+                            <input id="foto-input" type="file" accept="image/*" hidden>
+                        </div>
+                        <span id="fotoError" class="error-message"></span>
+                    </div>
+
+                    <!-- Nome -->
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <div class="input-wrapper">
+                            <input 
+                                id="nome" 
+                                name="nome" 
+                                type="text" 
+                                placeholder="João da Silva"
+                                class="input-field"
+                            >
+                            <svg id="nomeCheck" class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <span id="nomeError" class="error-message"></span>
+                    </div>
+
+                    <!-- Data de Nascimento -->
+                    <div class="form-group">
+                        <label for="dataNascimento">Data de Nascimento</label>
+                        <div class="input-wrapper">
+                            <input 
+                                id="dataNascimento" 
+                                name="dataNascimento" 
+                                type="date"
+                                class="input-field"
+                            >
+                            <svg id="dataCheck" class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <span id="dataError" class="error-message"></span>
+                    </div>
+
+                    <!-- CPF -->
+                    <div class="form-group">
+                        <label for="cpf">CPF (11 dígitos)</label>
+                        <div class="input-wrapper">
+                            <input 
+                                id="cpf" 
+                                name="cpf" 
+                                type="text" 
+                                placeholder="12345678901"
+                                maxlength="11"
+                                class="input-field"
+                            >
+                            <svg id="cpfCheck" class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <span id="cpfError" class="error-message"></span>
+                    </div>
+
+                    <!-- CID -->
+                    <div class="form-group">
+                        <label for="cid">CID (Classificação de Doença)</label>
+                        <div class="input-wrapper">
+                            <input 
+                                id="cid" 
+                                name="cid" 
+                                type="text" 
+                                placeholder="Ex: A00, H90, 6A02"
+                                class="input-field uppercase"
+                            >
+                            <svg id="cidCheck" class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <span id="cidError" class="error-message"></span>
+                    </div>
+
+                    <!-- Cidade -->
+                    <div class="form-group">
+                        <label for="cidade">Cidade (MAIÚSCULAS)</label>
+                        <div class="input-wrapper">
+                            <input 
+                                id="cidade" 
+                                name="cidade" 
+                                type="text" 
+                                placeholder="SAO PAULO"
+                                class="input-field uppercase"
+                            >
+                            <svg id="cidadeCheck" class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <span id="cidadeError" class="error-message"></span>
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="submit-btn" disabled>
+                        Ir para Carteira
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

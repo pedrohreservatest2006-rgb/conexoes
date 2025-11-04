@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carteira GO card</title>
+    <link rel="stylesheet" href="carteira.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="wallet-card" id="walletCard">
+            <div class="wallet-header">
+                <h1 id="headerTitle">CARTEIRA GO CARD</h1>
+            </div>
+
+            <div class="wallet-content">
+                <div class="foto-section">
+                    <div id="fotoWallet" class="foto-wallet"></div>
+                </div>
+
+                <div class="info-section">
+                    <div class="info-field">
+                        <label class="label-cyan">NOME COMPLETO</label>
+                        <p id="nomeWallet" class="value-white">-</p>
+                    </div>
+
+                    <div class="info-field">
+                        <label class="label-cyan">DATA DE NASCIMENTO</label>
+                        <p id="dataWallet" class="value-white">-</p>
+                    </div>
+
+                    <div class="info-field">
+                        <label class="label-magenta">CPF</label>
+                        <p id="cpfWallet" class="value-white">-</p>
+                    </div>
+
+                    <div class="info-field">
+                        <label class="label-magenta">CID / DEFICIÊNCIA</label>
+                        <div>
+                            <p id="cidWallet" class="value-white">-</p>
+                            <p id="deficienciaWallet" class="value-white" style="font-size: 0.9em; margin-top: 4px; opacity: 0.8;">-</p>
+                        </div>
+                    </div>
+
+                    <div class="info-field">
+                        <label class="label-magenta">CIDADE</label>
+                        <p id="cidadeWallet" class="value-white">-</p>
+                    </div>
+                </div>
+
+                <div class="qrcode-section">
+                    <div id="qrcodeWallet" class="qrcode-placeholder"></div>
+                </div>
+            </div>
+
+            <div class="wallet-footer">
+                <p class="footer-text">Documento válido para fins de registro</p>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button id="printBtn" class="btn btn-primary">Imprimir</button>
+            <button id="downloadBtn" class="btn btn-primary">Baixar</button>
+            <button id="editBtn" class="btn btn-secondary">Editar</button>
+        </div>
+    </div>
+
+    <script src="carteira.js"></script>
+</body>
+</html>

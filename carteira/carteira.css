@@ -1,0 +1,240 @@
+/* Criando estilos completos para a carteira com tema cyberpunk neon */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a0a;
+  color: #00f3ff;
+  font-family: "Courier New", monospace;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+}
+
+.wallet-card {
+  background: #0f0f23;
+  border: 3px solid #00f3ff;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 30px rgba(0, 243, 255, 0.3), 0 0 60px rgba(255, 0, 255, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.wallet-card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255, 0, 255, 0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.wallet-header {
+  text-align: center;
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 1;
+}
+
+.wallet-header h1 {
+  color: #00f3ff;
+  font-size: 28px;
+  text-shadow: 0 0 10px #00f3ff;
+  letter-spacing: 2px;
+}
+
+.wallet-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 1;
+  align-items: start;
+}
+
+.foto-section {
+  display: flex;
+  justify-content: center;
+}
+
+.foto-wallet {
+  width: 180px;
+  height: 180px;
+  border: 3px solid #00f3ff;
+  border-radius: 15px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 0 20px rgba(0, 243, 255, 0.5), inset 0 0 20px rgba(0, 243, 255, 0.1);
+}
+
+.info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.info-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.label-cyan {
+  color: #00f3ff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px #00f3ff;
+}
+
+.label-magenta {
+  color: #ff00ff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px #ff00ff;
+}
+
+.value-white {
+  color: #ffffff;
+  font-size: 16px;
+  word-break: break-word;
+}
+
+.qrcode-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.qrcode-placeholder {
+  width: 160px;
+  height: 160px;
+  background: #ffffff;
+  border: 2px solid #00f3ff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 15px rgba(0, 243, 255, 0.4);
+  position: relative;
+}
+
+#qrcodeWallet {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#qrcodeWallet canvas,
+#qrcodeWallet img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.wallet-footer {
+  border-top: 1px solid #00f3ff;
+  padding-top: 20px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-text {
+  color: #00f3ff;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px #00f3ff;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 30px;
+  border: 2px solid #00f3ff;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: "Courier New", monospace;
+  letter-spacing: 1px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #00f3ff 0%, #00b8ff 100%);
+  color: #0f0f23;
+  box-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(0, 243, 255, 0.8);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #00f3ff;
+  box-shadow: 0 0 10px rgba(0, 243, 255, 0.3);
+}
+
+.btn-secondary:hover {
+  background: rgba(0, 243, 255, 0.1);
+  box-shadow: 0 0 20px rgba(0, 243, 255, 0.6);
+}
+
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .wallet-card {
+    box-shadow: none;
+    border-width: 2px;
+  }
+
+  .action-buttons {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .wallet-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .wallet-card {
+    padding: 20px;
+  }
+
+  .wallet-header h1 {
+    font-size: 22px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 12px;
+  }
+}
